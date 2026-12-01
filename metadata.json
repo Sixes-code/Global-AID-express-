@@ -1,0 +1,6 @@
+{
+  "name": "GLOBAL AID EXPRESS",
+  "description": "Plateforme internationale multilingue (FR/ES) de présentation de programmes d'aide financière documentés, de gestion des candidatures et de suivi logistique 3D pour l'Amérique latine et l'Espagne.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
